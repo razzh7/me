@@ -1,6 +1,6 @@
 'use client'
 import Link from "next/link"
-import { TiChevronLeft, TiChevronRight } from '@twistify/react-icons/ti'
+import { TiChevronLeft, TiChevronRight } from '@/components/icons'
 
 interface ArticleProps {
   name: string;

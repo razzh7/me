@@ -1,9 +1,7 @@
 "use client"
-import IconBlock from '@/components/icon/icon-blcok'
+import { IconBlock } from '@/components/icon-block'
 import Footer from '@/components/layout/footer'
-import { AiBilibiliOutlined as BIcon } from '@twistify/react-icons/ai'
-import { BiTwitterX } from '@twistify/react-icons/bi'
-import { TiLogoGithub } from '@twistify/react-icons/ti'
+import { AiBilibiliOutlined as BIcon, BiTwitterX, TiLogoGithub } from '@/components/icons'
 import Link from 'next/link'
 
 interface LinkProps {

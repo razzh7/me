@@ -1,6 +1,6 @@
 'use client'
 import { useFloating, useHover, useInteractions, offset } from '@floating-ui/react'
-import { AiBilibiliFilled as BilibiliIcon } from '@twistify/react-icons/ai'
+import { AiBilibiliFilled as BilibiliIcon } from '@/components/icons'
 import { useState } from 'react'
 
 interface OutLinkProps {
