@@ -13,6 +13,7 @@ export default function Top() {
 
   useEffect(() => {
     if (y > window.innerHeight / 2) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- Update visibility after the scroll position changes.
       setShow(true)
     } else {
       setShow(false)

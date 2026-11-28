@@ -1,7 +1,7 @@
 // @ts-nocheck
 'use client'
 import { useState, useEffect, useMemo } from 'react'
-import { TableOfContents } from '@/lib/toc'
+import type { TableOfContents } from '@/util/toc'
 import { cn } from '@/util/merge'
 
 interface TocProps {
@@ -73,6 +73,7 @@ export function useMounted() {
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- Reveal the table of contents after its first client commit.
     setMounted(true)
   }, [])
 
@@ -92,7 +93,7 @@ function hashId(url: string) {
   const raw = url.charAt(0) === '#' ? url.slice(1) : url
   try {
     return decodeURIComponent(raw)
-  } catch (error) {
+  } catch {
     return raw
   }
 }

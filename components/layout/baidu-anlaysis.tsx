@@ -16,6 +16,7 @@ export function BaiduAnlaysisScript() {
 
   useEffect(() => {
     if (window.location.href.includes('vercel.app')) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- The initial render precedes the client-only host check.
       setIsVercelUrl(true)
     }
   }, [])

@@ -20,7 +20,7 @@ export const ThemeProvider = ({ children }: PropsWithChildren) => {
   const [isSwitching, setIsSwitching] = useState(false)
   const switching = useRef(false)
   const lastInput = useRef(-Infinity)
-  const finishFrame = useRef<number>()
+  const finishFrame = useRef<number | undefined>(undefined)
 
   useEffect(() => () => {
     if (finishFrame.current !== undefined) cancelAnimationFrame(finishFrame.current)

@@ -51,6 +51,7 @@ function OutLink({
         {text}
       </a>
       <span
+        // eslint-disable-next-line react-hooks/refs -- Floating UI supplies this callback ref for the tooltip element.
         ref={refs.setFloating}
         style={floatingStyles}
         className={`

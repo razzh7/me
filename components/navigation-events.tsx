@@ -12,7 +12,7 @@ export function NavigationEvents() {
       if (window) {
         window._hmt.push(['_trackPageview', url])
       }
-    } catch (e) {}
+    } catch {}
   }, [pathname])
 
   return null

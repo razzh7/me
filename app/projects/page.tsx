@@ -135,7 +135,6 @@ function Projects() {
                 >
                   <div>
                     {type === 'img' ? (
-                      // eslint-disable-next-line @next/next/no-img-element
                       <img src={item.icon} className='w-[40px] h-[40px]' alt="twist-aplayer"/>
                     ) : (
                       <Icon size={40} color={color} />
