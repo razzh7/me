@@ -11,13 +11,15 @@ import {
   SkNginx,
   SkPythonLight,
   SkHtml,
-  SkCss
-} from '@twistify/react-icons/sk'
-import { MdiVuejs } from '@twistify/react-icons/mdi'
-import { IonLogoSass, IonLogoReact } from '@twistify/react-icons/ion'
-import { MiFileJsonRounded } from '@twistify/react-icons/mi'
-import { TaBrandPowershell, TaBrandDocker } from '@twistify/react-icons/ta'
-import { PhMarkdownLogoFill } from '@twistify/react-icons/ph'
+  SkCss,
+  MdiVuejs,
+  IonLogoSass,
+  IonLogoReact,
+  MiFileJsonRounded,
+  TaBrandPowershell,
+  TaBrandDocker,
+  PhMarkdownLogoFill
+} from '@/components/icons'
 
 interface MdxPreProps extends React.HTMLAttributes<HTMLPreElement> {
   'data-raw-string'?: string,

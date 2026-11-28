@@ -3,3 +3,7 @@ allowBuilds:
   es5-ext: false
   esbuild: false
   sharp: false
+
+# This release bundles its icons and does not import the declared icon dependency.
+overrides:
+  'twist-aplayer@1.4.18>@twistify/react-icons': '-'

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useEffect } from 'react'
 import { cn } from "@/util/merge"
 import styles from '@/styles/posts.module.css'
-import { AiBilibiliOutlined as BIcon } from '@twistify/react-icons/ai'
+import { AiBilibiliOutlined as BIcon } from '@/components/icons'
 import PostsTabs from '@/components/posts-tabs'
 import type { CSSProperties, ReactNode } from 'react'
 import type { PostsProps } from '@/util/post'

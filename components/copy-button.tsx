@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import Button from "@/components/button"
-import { RaCheck, RaCopy } from "@twistify/react-icons/ra"
+import { RaCheck, RaCopy } from '@/components/icons'
 import { cn } from '@/util/merge'
 import cpoy from 'copy-to-clipboard'
 

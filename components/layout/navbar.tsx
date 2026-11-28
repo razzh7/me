@@ -1,10 +1,12 @@
 import Link from 'next/link'
 import ThemeButton from './theme-button'
-import { AiGithubFilled } from '@twistify/react-icons/ai'
-import { MiArticleOutline } from '@twistify/react-icons/mi'
-import { SoLightbulbMinimalisticOutline } from '@twistify/react-icons/so'
-import { TaBrandBooking } from '@twistify/react-icons/ta'
-import { PhButterfly } from '@twistify/react-icons/ph'
+import {
+  AiGithubFilled,
+  MiArticleOutline,
+  SoLightbulbMinimalisticOutline,
+  TaBrandBooking,
+  PhButterfly
+} from '@/components/icons'
 import Logo from './logo'
 
 function Navbar() {

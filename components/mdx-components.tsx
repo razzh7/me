@@ -10,7 +10,7 @@ import TheEnd from './the-end'
 import OutLink from './outlink'
 import BetweenArticle from './between-article'
 import MomentsImageGrid from './moments-image-grid'
-import IconBlock from './icon/icon-blcok'
+import { IconBlock } from '@/components/icon-block'
 
 const sharedComponents = {
   ImagePreview,

@@ -1,11 +1,20 @@
 'use client'
-import { MdiLeafMaple, MdiAndroidDebugBridge, MdiLanguageTypescript } from '@twistify/react-icons/mdi'
-import { MiAdminPanelSettingsOutline, MiStackedLineChart, MiEditNoteSharp, MiRainyLight } from '@twistify/react-icons/mi'
-import { TaDeviceIpadMinus, TaBrandRedux, TaTemplate } from '@twistify/react-icons/ta'
-import { SkExpressjsDark } from '@twistify/react-icons/sk'
-import { SoPostsCarouselHorizontalBoldDuotone } from '@twistify/react-icons/so'
-import { AiCarOutlined } from '@twistify/react-icons/ai'
-import { BiBarChartSteps } from '@twistify/react-icons/bi'
+import {
+  MdiLeafMaple,
+  MdiAndroidDebugBridge,
+  MdiLanguageTypescript,
+  MiAdminPanelSettingsOutline,
+  MiStackedLineChart,
+  MiEditNoteSharp,
+  TaDeviceIpadMinus,
+  TaBrandRedux,
+  TaTemplate,
+  SkExpressjsDark,
+  SoPostsCarouselHorizontalBoldDuotone,
+  AiCarOutlined,
+  BiBarChartSteps
+} from '@/components/icons'
+import { RazzhLogo } from '@/components/razzh-logo'
 import { useTheme } from '@/hooks/useTheme'
 import type { CSSProperties } from 'react'
 
@@ -29,7 +38,7 @@ function Projects() {
     {
       title: 'me',
       description: 'My personal blog powered by Next.js.',
-      icon: MiRainyLight,
+      icon: RazzhLogo,
       href: 'https://github.com/razzh7/me'
     },
     {

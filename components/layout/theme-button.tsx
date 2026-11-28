@@ -1,4 +1,4 @@
-import { TiModeDark, TiSunny } from '@twistify/react-icons/ti'
+import { TiModeDark, TiSunny } from '@/components/icons'
 import { useTheme } from '@/hooks/useTheme'
 
 function ThemeButton() {
