@@ -13,17 +13,17 @@ export type PostsProps = {
 } & Post
 
 export interface PostPageProps {
-  params: {
+  params: Promise<{
     slug: string
-  }
+  }>
 }
 
-export function getSpecialPost({ params }: PostPageProps) {
-  return posts.find((post: Post) => post.slug === params.slug && post.publish)
+export function getSpecialPost(slug: string) {
+  return posts.find((post: Post) => post.slug === slug && post.publish)
 }
 
-export function getSpecialMemoirs({ params }: PostPageProps) {
-  return memoirs.find((memoir: Memoirs) => memoir.slug === params.slug && memoir.publish)
+export function getSpecialMemoirs(slug: string) {
+  return memoirs.find((memoir: Memoirs) => memoir.slug === slug && memoir.publish)
 }
 
 export const getPosts = (type: BlogType) => {

@@ -21,14 +21,13 @@ const Plum = () => {
 
   const { random } = Math
   const [mouted, setMouted] = useState(false)
-  const start = useRef<Fn>()
+  const start = useRef<Fn | undefined>(undefined)
   const len = useRef(6)
   const stopped = useRef(false)
 
   const el = useRef<HTMLCanvasElement | null>(null)
 
   const initCanvas = (canvas: HTMLCanvasElement, width = 400, height = 400, _dpi?: number) => {
-    // eslint-disable-next-line
     const ctx = canvas.getContext('2d')!
 
     const dpr = window.devicePixelRatio || 1
@@ -65,12 +64,14 @@ const Plum = () => {
   let steps: Fn[] = []
   let prevSteps: Fn[] = []
 
+  // eslint-disable-next-line react-hooks/purity -- Measure the first frame interval from render.
   let lastTime = performance.now()
   const interval = 1000 / 40
-  // eslint-disable-next-line
+  // eslint-disable-next-line prefer-const -- The frame closes over controls before the hook returns them.
   let controls: ReturnType<typeof useRafFn>
   const frame = () => {
     if (performance.now() - lastTime < interval) return
+    // eslint-disable-next-line react-hooks/immutability -- Each frame consumes its queue and collects the next frame separately.
     prevSteps = steps
     steps = []
     lastTime = performance.now()
@@ -89,9 +90,10 @@ const Plum = () => {
       }
     })
   }
+  // eslint-disable-next-line react-hooks/immutability -- The running frame uses these controls to pause when its queue is empty.
   controls = useRafFn(frame)
   const renderPages = ['/', '/posts/', '/books/', '/projects/', '/memoirs/']
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- The page list is constant across renders.
   const isRender = useMemo(() => renderPages.includes(pathname), [pathname])
   const fn = async () => {
     if (!isRender && mouted) {
@@ -156,8 +158,9 @@ const Plum = () => {
   }
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- Apply the route visibility check when the canvas starts.
     fn()
-    // eslint-disable-next-line
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- Restart only on route or theme changes.
   }, [pathname, theme])
 
   return isRender ? (

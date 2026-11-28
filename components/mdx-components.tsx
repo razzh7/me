@@ -172,6 +172,7 @@ export default function MdxContent({ code, components, ...props }: MDXProps) {
   const Component = useMDXComponent(code)
   return (
     <div className='mdx slide-enter-content'>
+      {/* eslint-disable-next-line react-hooks/static-components -- Velite supplies the compiled component for this statically rendered article. */}
       <Component components={{ ...sharedComponents, ...components }} {...props} />
     </div>
   )

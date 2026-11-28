@@ -9,7 +9,8 @@ import Badge from '@/components/badge'
 import { memoirs } from '#velite'
 
 export async function generateMetadata({ params }: PostPageProps) {
-  const post = await getSpecialMemoirs({ params })
+  const { slug } = await params
+  const post = getSpecialMemoirs(slug)
 
   return {
     title: post?.title
@@ -25,7 +26,8 @@ export async function generateStaticParams() {
 }
 
 export default async function PostPage({ params }: PostPageProps) {
-  const post = await getSpecialMemoirs({ params })
+  const { slug } = await params
+  const post = getSpecialMemoirs(slug)
 
   if (!post) {
     notFound()
