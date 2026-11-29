@@ -3,4 +3,4 @@
 [razzh.cn](https://razzh.cn)  
 [vercel.app](https://razzh.vercel.app/)
 
-Icons: [Twist Icons](https://icons.razzh.cn/)
+Icons: [Twist Icons](https://twist-icons-docs.vercel.app)
