@@ -2,7 +2,7 @@ packages:
   - 'tools/lint'
 
 patchedDependencies:
-  'next@16.4.6': patches/next@16.4.6.patch
+  'next@16.5.0': patches/next@16.5.0.patch
 
 allowBuilds:
   core-js: false
