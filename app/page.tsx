@@ -1,7 +1,7 @@
 "use client"
 import { IconBlock } from '@/components/icon-block'
-import Footer from '@/components/layout/footer'
 import { AiBilibiliOutlined as BIcon, BiTwitterX, TiLogoGithub } from '@/components/icons'
+import Footer from '@/components/layout/footer'
 import Link from 'next/link'
 
 interface LinkProps {
@@ -48,7 +48,7 @@ const Home = () => (
             icon="/icons/twistbot.png"
             name="Twistbot"
           />
-          , a personal AI Agent assistant.
+          {" "} a personal AI Agent assistant.
         </div>
         <div className='mb-3'>
           Contribute to{" "}
@@ -106,7 +106,7 @@ const Home = () => (
             icon="/icons/openbot.svg"
             name="OpenBot"
           />
-          ,{" "}
+          {" "}
           <IconBlock
             href="https://github.com/earendil-works/pi"
             icon="/icons/pi.svg"
@@ -118,7 +118,8 @@ const Home = () => (
             icon="/icons/lobehub.svg"
             name="LobeHub"
           />
-          , and learning their architectural design in order to design and implement my own Harness Agent.
+          {" "}
+          and learning their architectural design in order to design and implement my own Harness Agent.
         </div>
       </div>
       <Divider />
